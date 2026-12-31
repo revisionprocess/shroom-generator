@@ -1,4 +1,6 @@
-# MushMash Character Creator: V6
+# Shroom-Generator
+
+**MushMash Character Creator: V6**
 
 Build, name and export your own **Shroomie** with the official MushMash artwork.
 
